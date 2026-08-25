@@ -1,0 +1,33 @@
+.class final Lcom/google/android/gms/internal/ads/zzbvb;
+.super Ljava/lang/Object;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+
+# instance fields
+.field public final zza:J
+
+.field public final zzb:Lcom/google/android/gms/internal/ads/zzbuz;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/ads/zzbvc;Lcom/google/android/gms/internal/ads/zzbuz;)V
+    .locals 2
+
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Lcom/google/android/gms/ads/internal/zzt;->zzk()Lcom/google/android/gms/common/util/Clock;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Lcom/google/android/gms/common/util/Clock;->currentTimeMillis()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lcom/google/android/gms/internal/ads/zzbvb;->zza:J
+
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/zzbvb;->zzb:Lcom/google/android/gms/internal/ads/zzbuz;
+
+    return-void
+.end method

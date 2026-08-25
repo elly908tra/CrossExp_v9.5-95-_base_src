@@ -1,0 +1,801 @@
+Manifest-Version: 1.0
+
+Name: ANTISPLIT_BY_APKTOOL_M.txt
+SHA1-Digest: ObUA2xKA+LjmWMPWbJiJbNPsvVQ=
+
+Name: AndroidManifest.xml
+SHA1-Digest: iY+9UJorrkphlSIolnI7++C1Tfg=
+
+Name: DebugProbesKt.bin
+SHA1-Digest: 0zK7/VFaLRiswyvT5Pel0WgPd7E=
+
+Name: META-INF/NOTICE.md
+SHA1-Digest: RFJXkGNWEnr5nsq75SuamuVDoZU=
+
+Name: META-INF/androidx.activity_activity-compose.version
+SHA1-Digest: eAwolet2IZ0Uo69Dd3PeOclUIEM=
+
+Name: META-INF/androidx.activity_activity-ktx.version
+SHA1-Digest: eAwolet2IZ0Uo69Dd3PeOclUIEM=
+
+Name: META-INF/androidx.activity_activity.version
+SHA1-Digest: eAwolet2IZ0Uo69Dd3PeOclUIEM=
+
+Name: META-INF/androidx.annotation_annotation-experimental.version
+SHA1-Digest: PiFa+dEot12F03xT25PPrYhhDhM=
+
+Name: META-INF/androidx.appcompat_appcompat-resources.version
+SHA1-Digest: 1+hUhfNeI1JzMmgFHHEs5urc690=
+
+Name: META-INF/androidx.arch.core_core-runtime.version
+SHA1-Digest: SKSw3Sg0L5ghG4rN8NohShHNpBI=
+
+Name: META-INF/androidx.autofill_autofill.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.browser_browser.version
+SHA1-Digest: euWbu2gnuKldD2YYRrO5Ke9pJVY=
+
+Name: META-INF/androidx.compose.animation_animation-core.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.animation_animation.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.foundation_foundation-layout.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.foundation_foundation.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.material3_material3.version
+SHA1-Digest: 7EwKRurFcupmz0D17+jbdNaARNM=
+
+Name: META-INF/androidx.compose.material_material-icons-core.version
+SHA1-Digest: iz5xum60KSMuq/QgkSfUCCF47FA=
+
+Name: META-INF/androidx.compose.material_material-icons-extended.versi
+ on
+SHA1-Digest: iz5xum60KSMuq/QgkSfUCCF47FA=
+
+Name: META-INF/androidx.compose.material_material-ripple.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.runtime_runtime-annotation.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.runtime_runtime-saveable.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.runtime_runtime.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui-geometry.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui-graphics.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui-text.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui-tooling-preview.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui-unit.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui-util.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.compose.ui_ui.version
+SHA1-Digest: gqXFMz9A5lrTk162/IjIekFgYzI=
+
+Name: META-INF/androidx.core_core-ktx.version
+SHA1-Digest: ssQsYrIjMA7vSU8+9GHxjfSPapA=
+
+Name: META-INF/androidx.core_core-splashscreen.version
+SHA1-Digest: F+hX1XsXXSoc9z2LjSbAb8O+FGU=
+
+Name: META-INF/androidx.core_core-viewtree.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.core_core.version
+SHA1-Digest: ssQsYrIjMA7vSU8+9GHxjfSPapA=
+
+Name: META-INF/androidx.customview_customview-poolingcontainer.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.customview_customview.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.databinding_viewbinding.version
+SHA1-Digest: v9McXzG5NOSoRJN9j+ZfWJqHL3s=
+
+Name: META-INF/androidx.datastore_datastore-core.version
+SHA1-Digest: hIkPM/8DhvCkVnLJFqUQ9MamJzQ=
+
+Name: META-INF/androidx.datastore_datastore-preferences-core.version
+SHA1-Digest: hIkPM/8DhvCkVnLJFqUQ9MamJzQ=
+
+Name: META-INF/androidx.datastore_datastore-preferences.version
+SHA1-Digest: hIkPM/8DhvCkVnLJFqUQ9MamJzQ=
+
+Name: META-INF/androidx.datastore_datastore.version
+SHA1-Digest: hIkPM/8DhvCkVnLJFqUQ9MamJzQ=
+
+Name: META-INF/androidx.emoji2_emoji2.version
+SHA1-Digest: ywpvnTfCd+j7rHxcSYv+nPWibwU=
+
+Name: META-INF/androidx.fragment_fragment.version
+SHA1-Digest: TaYyXV2BJXdIN+CZ1ROs+957JOs=
+
+Name: META-INF/androidx.graphics_graphics-path.version
+SHA1-Digest: z8X+Oh1vfnc+sBnQRoFpdkjSPnY=
+
+Name: META-INF/androidx.hilt_hilt-lifecycle-viewmodel-compose.version
+SHA1-Digest: L999BPA3IFXJ13ykPZo8CHmJBfM=
+
+Name: META-INF/androidx.hilt_hilt-lifecycle-viewmodel.version
+SHA1-Digest: L999BPA3IFXJ13ykPZo8CHmJBfM=
+
+Name: META-INF/androidx.hilt_hilt-navigation-compose.version
+SHA1-Digest: L999BPA3IFXJ13ykPZo8CHmJBfM=
+
+Name: META-INF/androidx.interpolator_interpolator.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core-ktx.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-process.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime-compose.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime-ktx.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-service.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-compose.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-ktx.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel-savedstate.versi
+ on
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+SHA1-Digest: Ywy0/XEThKJwjlu9X13UrCWZZe8=
+
+Name: META-INF/androidx.loader_loader.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.navigation_navigation-common.version
+SHA1-Digest: 0D+1tEEQcVwmnVr3Cp3kONaTvMk=
+
+Name: META-INF/androidx.navigation_navigation-compose.version
+SHA1-Digest: 0D+1tEEQcVwmnVr3Cp3kONaTvMk=
+
+Name: META-INF/androidx.navigation_navigation-runtime.version
+SHA1-Digest: 0D+1tEEQcVwmnVr3Cp3kONaTvMk=
+
+Name: META-INF/androidx.privacysandbox.ads_ads-adservices-java.version
+SHA1-Digest: 7WbJzb/Rq7DbnkzekyBowTc5dX0=
+
+Name: META-INF/androidx.privacysandbox.ads_ads-adservices.version
+SHA1-Digest: 7WbJzb/Rq7DbnkzekyBowTc5dX0=
+
+Name: META-INF/androidx.profileinstaller_profileinstaller.version
+SHA1-Digest: ywpvnTfCd+j7rHxcSYv+nPWibwU=
+
+Name: META-INF/androidx.room_room-runtime.version
+SHA1-Digest: efjP+YEay/RUMjr9ny+mzSqLdnQ=
+
+Name: META-INF/androidx.savedstate_savedstate-compose.version
+SHA1-Digest: pQonaHWW+aM6MNVnzql1jg8cZ70=
+
+Name: META-INF/androidx.savedstate_savedstate-ktx.version
+SHA1-Digest: pQonaHWW+aM6MNVnzql1jg8cZ70=
+
+Name: META-INF/androidx.savedstate_savedstate.version
+SHA1-Digest: pQonaHWW+aM6MNVnzql1jg8cZ70=
+
+Name: META-INF/androidx.sqlite_sqlite-framework.version
+SHA1-Digest: +XsPgR8lkGq3jxqliRDbV1fGTFg=
+
+Name: META-INF/androidx.sqlite_sqlite.version
+SHA1-Digest: +XsPgR8lkGq3jxqliRDbV1fGTFg=
+
+Name: META-INF/androidx.startup_startup-runtime.version
+SHA1-Digest: OxxKFJcpzAROGjnfMbNijNv1+JU=
+
+Name: META-INF/androidx.tracing_tracing.version
+SHA1-Digest: z3RL0AeFCwRgHchlgV7A9eYMaXA=
+
+Name: META-INF/androidx.vectordrawable_vectordrawable-animated.version
+SHA1-Digest: BeF7ZGqBckDCBhhvlPj0xwl01dw=
+
+Name: META-INF/androidx.vectordrawable_vectordrawable.version
+SHA1-Digest: BeF7ZGqBckDCBhhvlPj0xwl01dw=
+
+Name: META-INF/androidx.versionedparcelable_versionedparcelable.versio
+ n
+SHA1-Digest: OxxKFJcpzAROGjnfMbNijNv1+JU=
+
+Name: META-INF/androidx.viewpager_viewpager.version
+SHA1-Digest: xTi2bHEQyjoCjM/kItDx+iAKmTU=
+
+Name: META-INF/androidx.webkit_webkit.version
+SHA1-Digest: fg+S1Nm90w1Tsirc41mxhMzdDdA=
+
+Name: META-INF/androidx.work_work-runtime.version
+SHA1-Digest: qMhtErFFm2a0fvZA8/DIeCLCWQE=
+
+Name: META-INF/androidx/annotation/annotation/LICENSE.txt
+SHA1-Digest: BDGZUu17Dzs6cK5NXZ+VQxe4+XA=
+
+Name: META-INF/androidx/collection/collection-ktx/LICENSE.txt
+SHA1-Digest: BDGZUu17Dzs6cK5NXZ+VQxe4+XA=
+
+Name: META-INF/androidx/collection/collection/LICENSE.txt
+SHA1-Digest: BDGZUu17Dzs6cK5NXZ+VQxe4+XA=
+
+Name: META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
+SHA1-Digest: BDGZUu17Dzs6cK5NXZ+VQxe4+XA=
+
+Name: META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
+SHA1-Digest: BDGZUu17Dzs6cK5NXZ+VQxe4+XA=
+
+Name: META-INF/com.google.dagger_dagger-lint-aar.version
+SHA1-Digest: LdnucAa9XJj0R12PVl8b1iRRDC8=
+
+Name: META-INF/com.google.dagger_dagger.version
+SHA1-Digest: LdnucAa9XJj0R12PVl8b1iRRDC8=
+
+Name: META-INF/com.google.dagger_hilt-android.version
+SHA1-Digest: LdnucAa9XJj0R12PVl8b1iRRDC8=
+
+Name: META-INF/com.google.dagger_hilt-core.version
+SHA1-Digest: LdnucAa9XJj0R12PVl8b1iRRDC8=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA1-Digest: vxSVy7y23CwBe96VSdud7RS71HA=
+
+Name: META-INF/kotlinx_coroutines_android.version
+SHA1-Digest: mCkRPtNW8mH5IC94JZ8ykZ6eXZs=
+
+Name: META-INF/kotlinx_coroutines_core.version
+SHA1-Digest: mCkRPtNW8mH5IC94JZ8ykZ6eXZs=
+
+Name: META-INF/services/u7.f0
+SHA1-Digest: FJdlSX9a2mdvS9XnMuuaxJyZqi8=
+
+Name: META-INF/services/z7.u
+SHA1-Digest: lXYL6/EDs7uymhI/+RIKV7YMT+c=
+
+Name: META-INF/version-control-info.textproto
+SHA1-Digest: ORsf3kNVQsmYpfIKJ2Nm7cC73EE=
+
+Name: assets/dexopt/baseline.prof
+SHA1-Digest: 24TKtmx7KFXfGZ68BpUsDJv/pDg=
+
+Name: assets/dexopt/baseline.profm
+SHA1-Digest: 3uWigl7vn1ROpb5zd3t4fO4E33E=
+
+Name: classes.dex
+SHA1-Digest: RPwyKTFTigXJP2ZJxFURzmQ+5/s=
+
+Name: classes2.dex
+SHA1-Digest: k5ZX6+OsP6I65s7aRXO/AG8whZM=
+
+Name: classes3.dex
+SHA1-Digest: Cbtkg7OBxcFOGYTKLIxfC/L+65k=
+
+Name: kotlin-tooling-metadata.json
+SHA1-Digest: iSWMy8JOeTGaA2yjAzSx8KbhtW0=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA1-Digest: DWpg8xsXc/2E9L+b1GhilnlnDjQ=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA1-Digest: y0Ea0Vio0ECdFID92TFT981AVhI=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA1-Digest: JjFmGa9ZE5Ojwbby/gjC3ZrXqzw=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA1-Digest: s77YZnUTXLwIPPwo1dQIdtWow9A=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA1-Digest: KeZUknugwh2nhSnZ1rnSGLksiUU=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA1-Digest: tBf0zca5xx18L76UXoMdlWWVnUQ=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA1-Digest: JT6PHWh/1i3rr7dx+KvBYytGPmU=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA1-Digest: X1OTgfhQS6QFm0VsgPXLaG9vnu8=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA1-Digest: 18F/y0SzCm7+idQ2qhAqvlLgCKY=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: CV4WlQQMDBlkJLNYR0xKgZjKOsk=
+
+Name: play-services-ads-api.properties
+SHA1-Digest: Z8hF7ksdWntR/1UzkCxui7fFOTc=
+
+Name: play-services-ads-identifier.properties
+SHA1-Digest: OgoJ06XbuZpaAtYQ0bQEK7Uy1OU=
+
+Name: play-services-ads.properties
+SHA1-Digest: bbUIDHyWDTUmzXikN7H74KNRbTI=
+
+Name: play-services-appset.properties
+SHA1-Digest: 9Y+O3b3m8oX0QFwQ+8hRby/I7dI=
+
+Name: play-services-base.properties
+SHA1-Digest: 0HEp05vCbmXKsJjriGqR/mJkfXM=
+
+Name: play-services-basement.properties
+SHA1-Digest: K57+al0sXkhTZUgzx9FjswtMhnM=
+
+Name: play-services-measurement-base.properties
+SHA1-Digest: XTIE6jHMl8nncCn5SK3wly2J5gU=
+
+Name: play-services-measurement-sdk-api.properties
+SHA1-Digest: 2Q2W2x7w3to9fPS0gnyPoAXLLu8=
+
+Name: play-services-tasks.properties
+SHA1-Digest: O5c/ggc+CesHvilvNfuL0YL96Cg=
+
+Name: res/anim-v21/fragment_fast_out_extra_slow_in.xml
+SHA1-Digest: 8ZF+OwVwCmsmN2B4hkNy53nz9S0=
+
+Name: res/anim/toolbox_collapsing.xml
+SHA1-Digest: 4xJ2ym7w59Mujy1Xh0hvYWYC5GE=
+
+Name: res/anim/toolbox_expanding.xml
+SHA1-Digest: jszpTmW1jLDhIRZNuzIZTyalNdw=
+
+Name: res/animator/fragment_close_enter.xml
+SHA1-Digest: CrN1mHQeaocNHlafLXVAYas4JpI=
+
+Name: res/animator/fragment_close_exit.xml
+SHA1-Digest: H31PUphpwLVB9lukAzuyqwp1/rU=
+
+Name: res/animator/fragment_fade_enter.xml
+SHA1-Digest: wetYRzwkUCi4xsejb6FxlU/mqVw=
+
+Name: res/animator/fragment_fade_exit.xml
+SHA1-Digest: ktNw6PsMZZknQV6velNsII12gXA=
+
+Name: res/animator/fragment_open_enter.xml
+SHA1-Digest: qW++277WoTNQ8SlJIULdz8Rh1pI=
+
+Name: res/animator/fragment_open_exit.xml
+SHA1-Digest: E1maufdqDjKio2Ndmq8AAMgmPZc=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA1-Digest: mZzUdGgvyy39JtkuGrv7+2WUSX0=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA1-Digest: 58odkoe3JdrGjHLRAecxduBqnQQ=
+
+Name: res/color/common_google_signin_btn_tint.xml
+SHA1-Digest: E2Dw6Jgof7GEDFVI80355ihzJHg=
+
+Name: res/color/vector_tint_color.xml
+SHA1-Digest: 5aT9IZcEqByLSgpqMM9/0tPXZnw=
+
+Name: res/color/vector_tint_theme_color.xml
+SHA1-Digest: mOPnmYwdA4m20KGpBPKizgFHRmA=
+
+Name: res/drawable-hdpi-v4/notification_oversize_large_icon_bg.png
+SHA1-Digest: gE73p9MJ/QM4XbCxRIou4afPXyg=
+
+Name: res/drawable-nodpi-v4/chr_1.png
+SHA1-Digest: 56wy6HzV2FM+mn0HxJ77vMzm3cA=
+
+Name: res/drawable-nodpi-v4/chr_10.png
+SHA1-Digest: eg9n77MXbgvkZ8tD0rwlrlT8TEs=
+
+Name: res/drawable-nodpi-v4/chr_11.png
+SHA1-Digest: vGFfB2Vuka3Hy+FWhsfHTZa3jrk=
+
+Name: res/drawable-nodpi-v4/chr_12.png
+SHA1-Digest: edZsa9yJ5tDr6o1CkTXl6kXRHVc=
+
+Name: res/drawable-nodpi-v4/chr_13.png
+SHA1-Digest: A+9jAogBRvlK8hlRSwobbgoVoZg=
+
+Name: res/drawable-nodpi-v4/chr_14.png
+SHA1-Digest: 3GBq1vlfaEJj3V3RdrbTQdMNyMs=
+
+Name: res/drawable-nodpi-v4/chr_15.png
+SHA1-Digest: PVyP57qcs3H0Rq8zQcrqdrMBOXY=
+
+Name: res/drawable-nodpi-v4/chr_16.png
+SHA1-Digest: ZUl4tn2mRkV/xUxTkccCZy3DJE4=
+
+Name: res/drawable-nodpi-v4/chr_17.png
+SHA1-Digest: cj3tHruhJEAE97fn+UIX2WnDIJE=
+
+Name: res/drawable-nodpi-v4/chr_18.png
+SHA1-Digest: hedL7+sOJ4kNsqgckUp5hJRfaBU=
+
+Name: res/drawable-nodpi-v4/chr_19.png
+SHA1-Digest: qImUnEtYLgLf8aQZ4bTh9wmD8+U=
+
+Name: res/drawable-nodpi-v4/chr_2.png
+SHA1-Digest: ywjhpCM4+A2ZV8bn5Oz5uNzUgL0=
+
+Name: res/drawable-nodpi-v4/chr_20.png
+SHA1-Digest: /nQjuI+fokTAOBL0uie4S3Grdak=
+
+Name: res/drawable-nodpi-v4/chr_21.png
+SHA1-Digest: 7drsXaEXIA+XrnPWtS+LuPs9+Lk=
+
+Name: res/drawable-nodpi-v4/chr_22.png
+SHA1-Digest: 33Y1ky0GMzNSX1ENiE7pSBy6tnU=
+
+Name: res/drawable-nodpi-v4/chr_23.png
+SHA1-Digest: s4jurR9z01trtXAr1aB6FVh+4Wo=
+
+Name: res/drawable-nodpi-v4/chr_24.png
+SHA1-Digest: xT6z1TAW9trJ0azOLqD9w/Poox4=
+
+Name: res/drawable-nodpi-v4/chr_25.png
+SHA1-Digest: v+VrstWDN7zjvyfho4ZqrTMUnns=
+
+Name: res/drawable-nodpi-v4/chr_26.png
+SHA1-Digest: movGTksT8MO9t6+GkV5jkJzOzAk=
+
+Name: res/drawable-nodpi-v4/chr_27.png
+SHA1-Digest: wNToWoUOME9GWo7eRk/8uVCNQ30=
+
+Name: res/drawable-nodpi-v4/chr_28.png
+SHA1-Digest: zFW+QCjUdgEF6+cFs0Qhs9m9zeE=
+
+Name: res/drawable-nodpi-v4/chr_29.png
+SHA1-Digest: CgEgftVcsm+Mwf3bO1Q/wHyvrcY=
+
+Name: res/drawable-nodpi-v4/chr_3.png
+SHA1-Digest: 3L2gG4C4Xx+WkQN1q5Z76h0K9IY=
+
+Name: res/drawable-nodpi-v4/chr_30.png
+SHA1-Digest: uqNWTkKBblLUM4kHqj0wBBJm9eg=
+
+Name: res/drawable-nodpi-v4/chr_31.png
+SHA1-Digest: Fsnmc+eYmnAkDF8SPYOR2K9K1uQ=
+
+Name: res/drawable-nodpi-v4/chr_32.png
+SHA1-Digest: Hn7YcMRFMZ1ltgburWfsDk58TRk=
+
+Name: res/drawable-nodpi-v4/chr_33.png
+SHA1-Digest: cKkljSEdxwUyTTbz+ywvinv6XDY=
+
+Name: res/drawable-nodpi-v4/chr_34.png
+SHA1-Digest: KprI6STOvwZtYNXnSbXeMe7u4Ag=
+
+Name: res/drawable-nodpi-v4/chr_35.png
+SHA1-Digest: FJuFahyzR7S0NtJC7qPrWGO/46M=
+
+Name: res/drawable-nodpi-v4/chr_36.png
+SHA1-Digest: Jbfjwzbzr9+dAws7/oAvDf9SsS4=
+
+Name: res/drawable-nodpi-v4/chr_37.png
+SHA1-Digest: MPk4kmaSznbUJVt8T4mn5n5H8Es=
+
+Name: res/drawable-nodpi-v4/chr_38.png
+SHA1-Digest: DpuAOUoiSCLccXyPPu0f66e24so=
+
+Name: res/drawable-nodpi-v4/chr_39.png
+SHA1-Digest: SRtlyeO5bTCg7VqZPM0lwMrxGDE=
+
+Name: res/drawable-nodpi-v4/chr_4.png
+SHA1-Digest: YkTPXeqU1ae0PoPw4DCVqlhYiKA=
+
+Name: res/drawable-nodpi-v4/chr_40.png
+SHA1-Digest: 5KnoFHMt97OA1QOxvxnM9cuMzko=
+
+Name: res/drawable-nodpi-v4/chr_41.png
+SHA1-Digest: ImApA6hPjbQjDVQX99nWn+/xJ7Q=
+
+Name: res/drawable-nodpi-v4/chr_42.png
+SHA1-Digest: IBUgjDJujink+3RKZlGTS1UPKLM=
+
+Name: res/drawable-nodpi-v4/chr_43.png
+SHA1-Digest: P8V0MuvMXZEJ+UNcQhAMjZAYNvI=
+
+Name: res/drawable-nodpi-v4/chr_44.png
+SHA1-Digest: rXQgg9rYI3MXnz3fyM80aDjSpVo=
+
+Name: res/drawable-nodpi-v4/chr_5.png
+SHA1-Digest: NuYwhiimhQavi1Fb5fXaogv36Ns=
+
+Name: res/drawable-nodpi-v4/chr_6.png
+SHA1-Digest: 1z7Xr9Y1DlbZEqMWcwc7IF/i29g=
+
+Name: res/drawable-nodpi-v4/chr_7.png
+SHA1-Digest: bYIhFZglLWntVLsuJKuHtsI/gfE=
+
+Name: res/drawable-nodpi-v4/chr_8.png
+SHA1-Digest: UNwREDuaNVEh0Eo+VRfP0329ljU=
+
+Name: res/drawable-nodpi-v4/chr_9.png
+SHA1-Digest: gTXEOpJiBgB5uzt5TXFxsXtLMRM=
+
+Name: res/drawable-nodpi-v4/tv_banner.png
+SHA1-Digest: aoFrWJImqtLEFlfKXrj3tnPIy2w=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA1-Digest: QXFuO8JkWZphIkzfeBKBvk161EU=
+
+Name: res/drawable-v23/compat_splash_screen_no_icon_background.xml
+SHA1-Digest: M+0V9te1rj2H6z2pHArMWOLJu5g=
+
+Name: res/drawable-xhdpi-v4/common_full_open_on_phone.png
+SHA1-Digest: HP+31ii3IcHx4ttOhH81nkSK1a8=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA1-Digest: dnObiFrk1DvtR5VGgJWQwE6oNeo=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA1-Digest: BzhvBeft2kMMmg4dwHk5bYQPZiw=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA1-Digest: URz3Lz/tIjMAtXfNHimWcDQLTtQ=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA1-Digest: NE2Il1N9BtSD/Z7BY6cnA22mVSE=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA1-Digest: cuJ+cwlm5QO6frAFAjbS9w6zhJ4=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal
+ _background.9.png
+SHA1-Digest: sg5GZdUVZHfUnBAP6hz2RwG7Ve0=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_norma
+ l_background.9.png
+SHA1-Digest: 1TUyGoQ4nUJ0c2CQVnuei4AMD5w=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal
+ _background.9.png
+SHA1-Digest: Bpq0g3htqIpxrfq1VseKs/3yTd0=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_norma
+ l_background.9.png
+SHA1-Digest: 7I6awTwBb0Qem/ZHckZdFC/aXqU=
+
+Name: res/drawable-xxhdpi-v4/googleg_disabled_color_18.png
+SHA1-Digest: SnPGdnIDgCp0sOBibA6ZKWY6cxI=
+
+Name: res/drawable-xxhdpi-v4/googleg_standard_color_18.png
+SHA1-Digest: QA9SY9bW8k8dSQBc+wXILohPpQw=
+
+Name: res/drawable/abc_vector_test.xml
+SHA1-Digest: 0JQKjhavgM4RmZ6wiKaGUNxIWsQ=
+
+Name: res/drawable/admob_close_button_black_circle_white_cross.xml
+SHA1-Digest: nm6TWKLiiZt43IYIED/1YQTLhMk=
+
+Name: res/drawable/admob_close_button_white_circle_black_cross.xml
+SHA1-Digest: 9a5vvtzhY6Q6z5zcYqurtNMItQI=
+
+Name: res/drawable/admob_close_button_white_cross.xml
+SHA1-Digest: Sb1ZfojxLauHvLTXu/dOFzEPVRk=
+
+Name: res/drawable/arrow_down.xml
+SHA1-Digest: WjIyrrqTLG0dYn0O5mD5w8nmZ1g=
+
+Name: res/drawable/arrow_left.xml
+SHA1-Digest: K8M70Hy6YkSXUY65Rpls/9lbujo=
+
+Name: res/drawable/arrow_right.xml
+SHA1-Digest: i6CCt9xkllVsQa2T9DbLs0ZxBs8=
+
+Name: res/drawable/arrow_up.xml
+SHA1-Digest: mWi2U1vl9QA71dvTRk+wba/6XRM=
+
+Name: res/drawable/bg_touchable.xml
+SHA1-Digest: sABN+ioKTieXxNx2TjoIcVPt6/U=
+
+Name: res/drawable/btn_minimized.xml
+SHA1-Digest: kPNBrK5oAXeRxlLZqAhE6o9WRx0=
+
+Name: res/drawable/common_google_signin_btn_icon_dark.xml
+SHA1-Digest: LPY5GTJbfQQxBGj4dHkEK4AeRRU=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_focused.xml
+SHA1-Digest: 2DaCs2xrHe8cY5Xv/0rKtBRqSjQ=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_normal.xml
+SHA1-Digest: ClCmhYum4AN1DbF4zlOs4mqTVs0=
+
+Name: res/drawable/common_google_signin_btn_icon_disabled.xml
+SHA1-Digest: +urC43yBGe10xY0fPYnXxDgnJEs=
+
+Name: res/drawable/common_google_signin_btn_icon_light.xml
+SHA1-Digest: ft4Z5eQzl8XYsIRzzJI5Ht0ZBWU=
+
+Name: res/drawable/common_google_signin_btn_icon_light_focused.xml
+SHA1-Digest: lNm0EbxvlwwMvQv20I78A3p48sY=
+
+Name: res/drawable/common_google_signin_btn_icon_light_normal.xml
+SHA1-Digest: m2JgWkrD8l4hd/Q48+nifdsgn9Q=
+
+Name: res/drawable/common_google_signin_btn_text_dark.xml
+SHA1-Digest: Ov7H01r0l0bF+FwYh3tjRcy20D8=
+
+Name: res/drawable/common_google_signin_btn_text_dark_focused.xml
+SHA1-Digest: ESLHDg0sKpVhn4ogBdC2RO0yIug=
+
+Name: res/drawable/common_google_signin_btn_text_dark_normal.xml
+SHA1-Digest: 8gaxoNr6jeL4VXAKFt0hCccWPHw=
+
+Name: res/drawable/common_google_signin_btn_text_disabled.xml
+SHA1-Digest: 2qy4y/pL+OWkxTrO+StbCklC2t4=
+
+Name: res/drawable/common_google_signin_btn_text_light.xml
+SHA1-Digest: 4MVRb1BbjmqUXocAsQSw08LEhBI=
+
+Name: res/drawable/common_google_signin_btn_text_light_focused.xml
+SHA1-Digest: 7vwPIYlbxntRTwkCh4cdfa7Acbk=
+
+Name: res/drawable/common_google_signin_btn_text_light_normal.xml
+SHA1-Digest: Reic4jVDx6VpFQg0/jVKjIeJBHg=
+
+Name: res/drawable/ic_close.xml
+SHA1-Digest: dnG8YiqZDfYk2hdF3T1STF8K1oI=
+
+Name: res/drawable/ic_invisible.xml
+SHA1-Digest: 9K3WwHzP4QZ9ZYJCIpSvXvLfKZw=
+
+Name: res/drawable/ic_launcher_background.xml
+SHA1-Digest: lVr2MyL2JHtD6SJ4aXcm1CPvPjg=
+
+Name: res/drawable/ic_launcher_foreground.xml
+SHA1-Digest: k0Mhdc/vku4bVjQJa+IliLVvLi0=
+
+Name: res/drawable/ic_launcher_mono.xml
+SHA1-Digest: o76VlZiRRsjOfzO/8F0NDVM1hDA=
+
+Name: res/drawable/ic_notif_crosshair.xml
+SHA1-Digest: cifj3uqn22f9cXSt6iCrLYMM6go=
+
+Name: res/drawable/ic_refresh_24.xml
+SHA1-Digest: RQR0iWgYgu2VkjROvlbpNVk1RWU=
+
+Name: res/drawable/ic_settings.xml
+SHA1-Digest: vmakDmbYaG4iaKN4Vg6bgRd5Jh8=
+
+Name: res/drawable/ic_visible.xml
+SHA1-Digest: VJ3EMtuHYQnMrY8AbRFM1OKVBEk=
+
+Name: res/drawable/ic_window_off.xml
+SHA1-Digest: KoklyQxSMx8+QpdO+b3MTp96sk8=
+
+Name: res/drawable/ic_window_on.xml
+SHA1-Digest: KRyNQB3+f0O0hqqhl0Fa7bjLAWU=
+
+Name: res/drawable/icon_background.xml
+SHA1-Digest: JrygY/CEVn4a88+uk0F2fI8fnBg=
+
+Name: res/drawable/notification_bg.xml
+SHA1-Digest: NH3kIhL8hTgYEDgOSo4blbpYpGQ=
+
+Name: res/drawable/notification_bg_low.xml
+SHA1-Digest: 1lUeZDwmgQTsl3JY5vnKH/g5ARQ=
+
+Name: res/drawable/notification_icon_background.xml
+SHA1-Digest: q63YYFFLkxHKnjaKg50Oe3qPKF0=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA1-Digest: 8hbxqzhFzkayPwzAIQaGLnFhWCQ=
+
+Name: res/drawable/offline_dialog_background.xml
+SHA1-Digest: zLpejORUUnEk8nFkW8df/NCQ8GA=
+
+Name: res/drawable/offline_dialog_default_icon_42dp.xml
+SHA1-Digest: om1pc3YaJ87JDtlNTEE6RtXMIWM=
+
+Name: res/drawable/vec_splash.xml
+SHA1-Digest: yGO9WZ5H/8RRob/hMYakM6VtPSM=
+
+Name: res/drawable/window_title_action_close.xml
+SHA1-Digest: KEzVEtQgfhy86ouJybV2gYFlQ0c=
+
+Name: res/drawable/window_title_action_minimize.xml
+SHA1-Digest: KlK6DGK/ImlGwIGt7zbB7JqZhQo=
+
+Name: res/layout-v21/notification_action.xml
+SHA1-Digest: rEQfFYwzhQ/1bUA+/3uocEc04Ik=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA1-Digest: 6XMrQ3tzXdPXLXXgWHRDf4/rilQ=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA1-Digest: 0F23wl5y6ARFmQMYkEfPzPXPYi8=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA1-Digest: cHt29mlQSRIbqG0flsWNcTug10c=
+
+Name: res/layout/admob_empty_layout.xml
+SHA1-Digest: 8ArAOcgFcG3qx9Okfl5241lE6/8=
+
+Name: res/layout/browser_actions_context_menu_page.xml
+SHA1-Digest: ztX2ZndY7ECrErUdfVFoIqKf7IY=
+
+Name: res/layout/browser_actions_context_menu_row.xml
+SHA1-Digest: FDq+JE5Vf/AsipOd8iVmKz8jdYE=
+
+Name: res/layout/ime_base_split_test_activity.xml
+SHA1-Digest: tOmQn4yXPg0KxMYJbKirGN2iyYE=
+
+Name: res/layout/ime_secondary_split_test_activity.xml
+SHA1-Digest: NH9mISkCpa5HNMxDEEoXhrYNvhA=
+
+Name: res/layout/notification_panel.xml
+SHA1-Digest: H8KEPybRVvmI6sK7ojFMLDRl/VE=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA1-Digest: e/obgUiL5UaT3Wuxc6fjHi2zMlM=
+
+Name: res/layout/notification_template_part_time.xml
+SHA1-Digest: uro9hHkeIiHBc5A5NBI9t9YnJ3E=
+
+Name: res/layout/offline_ads_dialog.xml
+SHA1-Digest: 8XjgXCSE9Ifm5++ta3VK2YlYNhY=
+
+Name: res/layout/splash_screen_view.xml
+SHA1-Digest: 5SL3Fyi407cEpYJkVSzEwIMVOPA=
+
+Name: res/layout/window_toolbox.xml
+SHA1-Digest: 2Xk7M6LWA2PXktZUm7jG6i4ZQk4=
+
+Name: res/mipmap-anydpi-v26/ic_launcher.xml
+SHA1-Digest: ONXHFdqI3jV6VR99+J5HwVMcjng=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA1-Digest: ArrTvRG4MjpDTFEMfUbCC/kCkb0=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA1-Digest: z36Pr057q4crENS2ZZYujfituAo=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA1-Digest: eEChrvOXnbA4CUDOJh08NlEXmyY=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: UesNZVSdN+exvqQM3x6/DMf7k8A=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA1-Digest: UER7DK2KD/tdGzMT5lMef70uxA0=
+
+Name: res/xml/image_share_filepaths.xml
+SHA1-Digest: bbE5wuRvZ8pE+Jia08hKoCG8mpI=
+
+Name: resources.arsc
+SHA1-Digest: rMNsnXjYo4iOJusbrkLy7m/AOyw=
+
+Name: user-messaging-platform.properties
+SHA1-Digest: KEwMUbDnNYVO13mmxJON2MmzABY=
+

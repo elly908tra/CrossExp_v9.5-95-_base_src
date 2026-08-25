@@ -1,0 +1,99 @@
+.class public final Lcom/google/android/gms/internal/ads/zzent;
+.super Ljava/lang/Object;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzeun;
+
+
+# instance fields
+.field private final zza:Lcom/google/android/gms/ads/internal/client/zzx;
+
+.field private final zzb:Z
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/ads/internal/client/zzx;Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzent;->zza:Lcom/google/android/gms/ads/internal/client/zzx;
+
+    iput-boolean p2, p0, Lcom/google/android/gms/internal/ads/zzent;->zzb:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic zza(Ljava/lang/Object;)V
+    .locals 3
+
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzcuu;
+
+    iget-object p1, p1, Lcom/google/android/gms/internal/ads/zzcuu;->zza:Landroid/os/Bundle;
+
+    sget-object v0, Lcom/google/android/gms/internal/ads/zzbci;->zzfT:Lcom/google/android/gms/internal/ads/zzbbz;
+
+    invoke-static {}, Lcom/google/android/gms/ads/internal/client/zzbd;->zzc()Lcom/google/android/gms/internal/ads/zzbcg;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/ads/zzbcg;->zzd(Lcom/google/android/gms/internal/ads/zzbbz;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-boolean v0, p0, Lcom/google/android/gms/internal/ads/zzent;->zzb:Z
+
+    const-string v1, "app_switched"
+
+    invoke-virtual {p1, v1, v0}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+
+    :cond_0
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzent;->zza:Lcom/google/android/gms/ads/internal/client/zzx;
+
+    if-eqz v0, :cond_2
+
+    iget v0, v0, Lcom/google/android/gms/ads/internal/client/zzx;->zza:I
+
+    const/4 v1, 0x1
+
+    const-string v2, "avo"
+
+    if-ne v0, v1, :cond_1
+
+    const-string v0, "p"
+
+    invoke-virtual {p1, v2, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_1
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_2
+
+    const-string v0, "l"
+
+    invoke-virtual {p1, v2, v0}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public synthetic zzb(Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/android/gms/internal/ads/c1;->a(Lcom/google/android/gms/internal/ads/zzeun;Ljava/lang/Object;)V
+
+    return-void
+.end method

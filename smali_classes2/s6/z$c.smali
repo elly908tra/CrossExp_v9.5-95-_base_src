@@ -1,0 +1,124 @@
+.class final Ls6/z$c;
+.super Lkotlin/coroutines/jvm/internal/m;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Li7/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ls6/z;->h(JLi7/l;Li7/a;Li7/l;Lz0/o;II)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# instance fields
+.field c:I
+
+.field final synthetic d:Li7/l;
+
+.field final synthetic f:J
+
+
+# direct methods
+.method constructor <init>(Li7/l;JLa7/e;)V
+    .locals 0
+
+    iput-object p1, p0, Ls6/z$c;->d:Li7/l;
+
+    iput-wide p2, p0, Ls6/z$c;->f:J
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p4}, Lkotlin/coroutines/jvm/internal/m;-><init>(ILa7/e;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;La7/e;)La7/e;
+    .locals 3
+
+    new-instance p1, Ls6/z$c;
+
+    iget-object v0, p0, Ls6/z$c;->d:Li7/l;
+
+    iget-wide v1, p0, Ls6/z$c;->f:J
+
+    invoke-direct {p1, v0, v1, v2, p2}, Ls6/z$c;-><init>(Li7/l;JLa7/e;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lu7/i0;
+
+    check-cast p2, La7/e;
+
+    invoke-virtual {p0, p1, p2}, Ls6/z$c;->l(Lu7/i0;La7/e;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    invoke-static {}, Lb7/b;->e()Ljava/lang/Object;
+
+    iget v0, p0, Ls6/z$c;->c:I
+
+    if-nez v0, :cond_0
+
+    invoke-static {p1}, Lw6/q;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Ls6/z$c;->d:Li7/l;
+
+    iget-wide v0, p0, Ls6/z$c;->f:J
+
+    invoke-static {v0, v1}, Lt1/q1;->l(J)Lt1/q1;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Li7/l;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object p1, Lw6/z;->a:Lw6/z;
+
+    return-object p1
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final l(Lu7/i0;La7/e;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Ls6/z$c;->create(Ljava/lang/Object;La7/e;)La7/e;
+
+    move-result-object p1
+
+    check-cast p1, Ls6/z$c;
+
+    sget-object p2, Lw6/z;->a:Lw6/z;
+
+    invoke-virtual {p1, p2}, Ls6/z$c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method

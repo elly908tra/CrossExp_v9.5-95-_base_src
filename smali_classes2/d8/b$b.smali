@@ -1,0 +1,61 @@
+.class final Ld8/b$b;
+.super Lj7/q;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Li7/q;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ld8/b;-><init>(Z)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic d:Ld8/b;
+
+
+# direct methods
+.method constructor <init>(Ld8/b;)V
+    .locals 0
+
+    iput-object p1, p0, Ld8/b$b;->d:Ld8/b;
+
+    const/4 p1, 0x3
+
+    invoke-direct {p0, p1}, Lj7/q;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lc8/j;Ljava/lang/Object;Ljava/lang/Object;)Li7/l;
+    .locals 0
+
+    new-instance p1, Ld8/b$b$a;
+
+    iget-object p3, p0, Ld8/b$b;->d:Ld8/b;
+
+    invoke-direct {p1, p3, p2}, Ld8/b$b$a;-><init>(Ld8/b;Ljava/lang/Object;)V
+
+    return-object p1
+.end method
+
+.method public bridge synthetic d(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lc8/j;
+
+    invoke-virtual {p0, p1, p2, p3}, Ld8/b$b;->a(Lc8/j;Ljava/lang/Object;Ljava/lang/Object;)Li7/l;
+
+    move-result-object p1
+
+    return-object p1
+.end method

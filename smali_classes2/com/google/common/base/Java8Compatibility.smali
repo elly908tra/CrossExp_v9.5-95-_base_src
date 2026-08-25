@@ -1,0 +1,50 @@
+.class final Lcom/google/common/base/Java8Compatibility;
+.super Ljava/lang/Object;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+
+# annotations
+.annotation runtime Lcom/google/common/base/ElementTypesAreNonnullByDefault;
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method static clear(Ljava/nio/Buffer;)V
+    .locals 0
+
+    invoke-virtual {p0}, Ljava/nio/Buffer;->clear()Ljava/nio/Buffer;
+
+    return-void
+.end method
+
+.method static flip(Ljava/nio/Buffer;)V
+    .locals 0
+
+    invoke-virtual {p0}, Ljava/nio/Buffer;->flip()Ljava/nio/Buffer;
+
+    return-void
+.end method
+
+.method static limit(Ljava/nio/Buffer;I)V
+    .locals 0
+
+    invoke-virtual {p0, p1}, Ljava/nio/Buffer;->limit(I)Ljava/nio/Buffer;
+
+    return-void
+.end method
+
+.method static position(Ljava/nio/Buffer;I)V
+    .locals 0
+
+    invoke-virtual {p0, p1}, Ljava/nio/Buffer;->position(I)Ljava/nio/Buffer;
+
+    return-void
+.end method

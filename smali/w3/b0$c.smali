@@ -1,0 +1,14 @@
+.class public abstract Lw3/b0$c;
+.super Lw3/b0$a;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lw3/b0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "c"
+.end annotation

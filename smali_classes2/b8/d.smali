@@ -1,0 +1,15 @@
+.class public final Lb8/d;
+.super Lz7/s;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lz7/s;-><init>(Z)V
+
+    return-void
+.end method

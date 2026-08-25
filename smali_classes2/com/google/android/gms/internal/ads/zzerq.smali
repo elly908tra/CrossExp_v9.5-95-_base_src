@@ -1,0 +1,61 @@
+.class public final Lcom/google/android/gms/internal/ads/zzerq;
+.super Ljava/lang/Object;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzeun;
+
+
+# instance fields
+.field private final zza:Ljava/lang/Integer;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Integer;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzerq;->zza:Ljava/lang/Integer;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic zza(Ljava/lang/Object;)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzerq;->zza:Ljava/lang/Integer;
+
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzcuu;
+
+    if-eqz v0, :cond_0
+
+    iget-object p1, p1, Lcom/google/android/gms/internal/ads/zzcuu;->zza:Landroid/os/Bundle;
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    const/16 v1, 0x14
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    const-string v1, "dspct"
+
+    invoke-virtual {p1, v1, v0}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public synthetic zzb(Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/android/gms/internal/ads/c1;->a(Lcom/google/android/gms/internal/ads/zzeun;Ljava/lang/Object;)V
+
+    return-void
+.end method

@@ -1,0 +1,41 @@
+.class public final Lcom/google/android/gms/internal/consent_sdk/zzcj;
+.super Ljava/lang/Object;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+
+# instance fields
+.field public zza:Ljava/lang/String;
+
+.field public zzb:Lcom/google/android/gms/internal/consent_sdk/zzcf;
+
+.field public zzc:Ljava/lang/String;
+
+.field public zzd:Ljava/lang/Boolean;
+
+.field public zze:Ljava/util/Map;
+
+.field public zzf:Lcom/google/android/gms/internal/consent_sdk/zzch;
+
+.field public zzg:Lcom/google/android/gms/internal/consent_sdk/zzcd;
+
+.field public zzh:Lcom/google/android/gms/internal/consent_sdk/zzci;
+
+.field public zzi:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
+
+    iput-object v0, p0, Lcom/google/android/gms/internal/consent_sdk/zzcj;->zze:Ljava/util/Map;
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    iput-object v0, p0, Lcom/google/android/gms/internal/consent_sdk/zzcj;->zzi:Ljava/util/List;
+
+    return-void
+.end method

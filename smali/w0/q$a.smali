@@ -1,0 +1,145 @@
+.class final Lw0/q$a;
+.super Lj7/q;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Li7/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lw0/q;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+
+# static fields
+.field public static final d:Lw0/q$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lw0/q$a;
+
+    invoke-direct {v0}, Lw0/q$a;-><init>()V
+
+    sput-object v0, Lw0/q$a;->d:Lw0/q$a;
+
+    return-void
+.end method
+
+.method constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lj7/q;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lw0/p;
+    .locals 76
+
+    const/16 v74, 0xf
+
+    const/16 v75, 0x0
+
+    const-wide/16 v1, 0x0
+
+    const-wide/16 v3, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const-wide/16 v7, 0x0
+
+    const-wide/16 v9, 0x0
+
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v13, 0x0
+
+    const-wide/16 v15, 0x0
+
+    const-wide/16 v17, 0x0
+
+    const-wide/16 v19, 0x0
+
+    const-wide/16 v21, 0x0
+
+    const-wide/16 v23, 0x0
+
+    const-wide/16 v25, 0x0
+
+    const-wide/16 v27, 0x0
+
+    const-wide/16 v29, 0x0
+
+    const-wide/16 v31, 0x0
+
+    const-wide/16 v33, 0x0
+
+    const-wide/16 v35, 0x0
+
+    const-wide/16 v37, 0x0
+
+    const-wide/16 v39, 0x0
+
+    const-wide/16 v41, 0x0
+
+    const-wide/16 v43, 0x0
+
+    const-wide/16 v45, 0x0
+
+    const-wide/16 v47, 0x0
+
+    const-wide/16 v49, 0x0
+
+    const-wide/16 v51, 0x0
+
+    const-wide/16 v53, 0x0
+
+    const-wide/16 v55, 0x0
+
+    const-wide/16 v57, 0x0
+
+    const-wide/16 v59, 0x0
+
+    const-wide/16 v61, 0x0
+
+    const-wide/16 v63, 0x0
+
+    const-wide/16 v65, 0x0
+
+    const-wide/16 v67, 0x0
+
+    const-wide/16 v69, 0x0
+
+    const-wide/16 v71, 0x0
+
+    const/16 v73, -0x1
+
+    invoke-static/range {v1 .. v75}, Lw0/q;->j(JJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJJIILjava/lang/Object;)Lw0/p;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p0}, Lw0/q$a;->a()Lw0/p;
+
+    move-result-object v0
+
+    return-object v0
+.end method

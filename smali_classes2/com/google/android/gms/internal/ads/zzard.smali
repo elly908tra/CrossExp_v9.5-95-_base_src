@@ -1,0 +1,28 @@
+.class public final Lcom/google/android/gms/internal/ads/zzard;
+.super Lcom/google/android/gms/internal/ads/zzhib;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzhjt;
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    throw v0
+.end method
+
+.method synthetic constructor <init>([B)V
+    .locals 0
+
+    invoke-static {}, Lcom/google/android/gms/internal/ads/zzare;->zza()Lcom/google/android/gms/internal/ads/zzare;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzhib;-><init>(Lcom/google/android/gms/internal/ads/zzhih;)V
+
+    return-void
+.end method

@@ -1,0 +1,53 @@
+.class public final Lcom/google/android/gms/internal/consent_sdk/zzdp;
+.super Ljava/lang/Object;
+.source "r8-map-id-47c5575f7e38748cf76e2129bd5430b0895063d2e1ba34d7b44e4491a764d8b2"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/consent_sdk/zzdo;
+
+
+# instance fields
+.field private final zza:Ljava/lang/Object;
+
+
+# direct methods
+.method private constructor <init>(Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/consent_sdk/zzdp;->zza:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public static zzb(Ljava/lang/Object;)Lcom/google/android/gms/internal/consent_sdk/zzdo;
+    .locals 1
+
+    new-instance v0, Lcom/google/android/gms/internal/consent_sdk/zzdp;
+
+    if-eqz p0, :cond_0
+
+    invoke-direct {v0, p0}, Lcom/google/android/gms/internal/consent_sdk/zzdp;-><init>(Ljava/lang/Object;)V
+
+    return-object v0
+
+    :cond_0
+    new-instance p0, Ljava/lang/NullPointerException;
+
+    const-string v0, "instance cannot be null"
+
+    invoke-direct {p0, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final zza()Ljava/lang/Object;
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/consent_sdk/zzdp;->zza:Ljava/lang/Object;
+
+    return-object v0
+.end method
